@@ -1,11 +1,11 @@
 {
   "id": "web-image.adapter",
   "name": "Web Image Adapter",
-  "description": "直リンク画像 URL のブックマークに _web_content_type を設定する。",
+  "description": "画像の URL の Web ブックマークを画像として扱い、画像そのものをサムネイルにします。",
   "descriptionKey": "webImageAdapter.manifest.description",
   "locales": { "ja": "locales/ja.json", "en": "locales/en.json" },
   "author": "WhiteCanvas Dev",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "minAppVersion": "0.1.0",
   "type": "extension",
   "icon": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><rect x=\"3\" y=\"4\" width=\"18\" height=\"16\" rx=\"2.5\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"8.5\" cy=\"9.5\" r=\"1.6\" fill=\"currentColor\"/><path d=\"M4 17l5-5 3.5 3.5 2.5-2.5 5 5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg>",

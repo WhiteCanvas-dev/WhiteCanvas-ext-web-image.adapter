@@ -1,3 +1,3 @@
 {
-  "webImageAdapter.manifest.description": "Sets _web_content_type on bookmarks of direct image URLs."
+  "webImageAdapter.manifest.description": "Image URLs as web bookmarks: treats them as images and uses the image itself as the thumbnail."
 }
